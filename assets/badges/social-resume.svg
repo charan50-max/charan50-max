@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="132" height="52" viewBox="0 0 132 52" role="img" aria-label="Resume">
+  <defs>
+    <filter id="sh-social-resume" x="-15%" y="-15%" width="130%" height="150%">
+      <feDropShadow dx="0" dy="3.5" stdDeviation="2.6" flood-color="#000000" flood-opacity="0.6"/>
+    </filter>
+    <linearGradient id="bg-social-resume" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#21262d"/>
+      <stop offset="100%" stop-color="#161b22"/>
+    </linearGradient>
+  </defs>
+  <rect x="5" y="3" width="122" height="40" rx="13" ry="13" fill="url(#bg-social-resume)" stroke="#3b434d" stroke-width="1.15" filter="url(#sh-social-resume)"/>
+  <g transform="translate(27.55, 14.25) scale(0.7292)">
+    <path d="M14 2H6c-1.1 0-1.99.9-1.99 2L4 20c0 1.1.89 2 1.99 2H18c1.1 0 2-.9 2-2V8l-6-6zm2 16H8v-2h8v2zm0-4H8v-2h8v2zm-3-5V3.5L18.5 9H13z" fill="#38BDF8"/>
+  </g>
+  <text x="53.55" y="27.73" fill="#e6edf3" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" letter-spacing="0.15">Resume</text>
+</svg>
