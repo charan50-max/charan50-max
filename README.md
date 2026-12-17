@@ -295,11 +295,23 @@ currently_building: Security simulators, IoT/DTN prototypes & full-stack web app
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=charan50-max&layout=compact&theme=transparent&title_color=38bdf8&text_color=94a3b8&hide_border=true" height="165" alt="Top Languages" />
 </p>
 
-<details open>
-  <summary><b>📈 Contribution Graph</b></summary>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=charan50-max&theme=react" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=charan50-max&theme=default" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=charan50-max&theme=react" width="85%" alt="Contribution Graph" />
+  </picture>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=charan50-max&theme=transparent&hide_border=true&ring=06b6d4&fire=38bdf8&currStreakLabel=38bdf8&sideLabels=94a3b8&dates=64748b&currStreakNum=38bdf8&sideNums=94a3b8&stroke=1e293b" height="165" alt="GitHub Streak" />
+</p>
+
+<details>
+  <summary><b>🧊 View 3D Contribution Graph</b> <i>(click to expand)</i></summary>
   <br />
   <p align="center">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=charan50-max&bg_color=0d1117&color=94a3b8&line=06b6d4&point=38bdf8&area=true&hide_border=true" width="100%" alt="Contribution Graph" />
+    <img src="https://ssr-contributions-svg.vercel.app/_/charan50-max?chart=3dbar&format=svg&weeks=40" width="85%" alt="3D Contribution Graph" />
   </p>
 </details>
 
