@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/charan-shetty-130b56281/"><img src="./assets/badges/social-linkedin.svg" alt="LinkedIn" /></a>&nbsp;&nbsp;<a href="https://github.com/charan50-max"><img src="./assets/badges/social-github.svg" alt="GitHub" /></a>&nbsp;&nbsp;<a href="mailto:shettycharan014@gmail.com"><img src="./assets/badges/social-email.svg" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/charan-shetty-130b56281/"><img src="./assets/badges/social-linkedin.svg" alt="LinkedIn" /></a>&nbsp;&nbsp;<a href="https://github.com/charan50-max"><img src="./assets/badges/social-github.svg" alt="GitHub" /></a>&nbsp;&nbsp;<a href="mailto:shettycharan014@gmail.com"><img src="./assets/badges/social-email.svg" alt="Email" /></a>&nbsp;&nbsp;<a href="./Charan%20Ramesh%20Shetty-resume.pdf"><img src="./assets/badges/social-resume.svg" alt="Resume" /></a>
 </p>
 
 <p align="center">
@@ -289,7 +289,8 @@ currently_building: Security simulators, IoT/DTN prototypes & full-stack web app
 <p align="center">
   <a href="https://www.linkedin.com/in/charan-shetty-130b56281/">LinkedIn</a> &nbsp;&bull;&nbsp;
   <a href="mailto:shettycharan014@gmail.com">shettycharan014@gmail.com</a> &nbsp;&bull;&nbsp;
-  <a href="https://github.com/charan50-max">GitHub</a>
+  <a href="https://github.com/charan50-max">GitHub</a> &nbsp;&bull;&nbsp;
+  <a href="./Charan%20Ramesh%20Shetty-resume.pdf">Resume</a>
 </p>
 
 <p align="center">
