@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="92" height="48" viewBox="0 0 92 48" role="img" aria-label="Vite">
+  <defs>
+    <filter id="sh-vite" x="-15%" y="-15%" width="130%" height="150%">
+      <feDropShadow dx="0" dy="3.5" stdDeviation="2.6" flood-color="#000000" flood-opacity="0.6"/>
+    </filter>
+    <linearGradient id="bg-vite" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#21262d"/>
+      <stop offset="100%" stop-color="#161b22"/>
+    </linearGradient>
+  </defs>
+  <rect x="5" y="3" width="82" height="36" rx="11" ry="11" fill="url(#bg-vite)" stroke="#3b434d" stroke-width="1.15" filter="url(#sh-vite)"/>
+  <g transform="translate(21.21, 12.75) scale(0.6875)">
+    <path d="M13.056 23.238a.57.57 0 0 1-1.02-.355v-5.202c0-.63-.512-1.143-1.144-1.143H5.148a.57.57 0 0 1-.464-.903l3.777-5.29c.54-.753 0-1.804-.93-1.804H.57a.574.574 0 0 1-.543-.746.6.6 0 0 1 .08-.157L5.008.78a.57.57 0 0 1 .467-.24h14.589a.57.57 0 0 1 .466.903l-3.778 5.29c-.54.755 0 1.806.93 1.806h5.745c.238 0 .424.138.513.322a.56.56 0 0 1-.063.603z" fill="#8B93FF"/>
+  </g>
+  <text x="46.22" y="25.55" fill="#e6edf3" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13.0" font-weight="600" letter-spacing="0.15">Vite</text>
+</svg>

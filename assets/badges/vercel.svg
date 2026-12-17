@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="109" height="48" viewBox="0 0 109 48" role="img" aria-label="Vercel">
+  <defs>
+    <filter id="sh-vercel" x="-15%" y="-15%" width="130%" height="150%">
+      <feDropShadow dx="0" dy="3.5" stdDeviation="2.6" flood-color="#000000" flood-opacity="0.6"/>
+    </filter>
+    <linearGradient id="bg-vercel" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#21262d"/>
+      <stop offset="100%" stop-color="#161b22"/>
+    </linearGradient>
+  </defs>
+  <rect x="5" y="3" width="99" height="36" rx="11" ry="11" fill="url(#bg-vercel)" stroke="#3b434d" stroke-width="1.15" filter="url(#sh-vercel)"/>
+  <g transform="translate(20.94, 12.75) scale(0.6875)">
+    <path d="m12 1.608 12 20.784H0Z" fill="#FFFFFF"/>
+  </g>
+  <text x="45.94" y="25.55" fill="#e6edf3" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13.0" font-weight="600" letter-spacing="0.15">Vercel</text>
+</svg>

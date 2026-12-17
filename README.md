@@ -9,18 +9,11 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/charan-shetty-130b56281/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://github.com/charan50-max">
-    <img src="https://img.shields.io/badge/GitHub-0f172a?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="mailto:shettycharan014@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://github.com/charan50-max?tab=followers">
-    <img src="https://img.shields.io/github/followers/charan50-max?style=for-the-badge&label=Followers&color=0891b2&labelColor=0f172a" alt="GitHub Followers" />
-  </a>
+  <a href="https://www.linkedin.com/in/charan-shetty-130b56281/"><img src="./assets/badges/social-linkedin.svg" alt="LinkedIn" /></a>&nbsp;&nbsp;<a href="https://github.com/charan50-max"><img src="./assets/badges/social-github.svg" alt="GitHub" /></a>&nbsp;&nbsp;<a href="mailto:shettycharan014@gmail.com"><img src="./assets/badges/social-email.svg" alt="Email" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/charan50-max?tab=followers"><img src="https://img.shields.io/github/followers/charan50-max?style=flat&label=Followers&color=161b22&labelColor=21262d&logo=github&logoColor=38bdf8" alt="GitHub Followers" /></a>
 </p>
 
 <p align="center">
@@ -224,45 +217,45 @@ currently_building: Security simulators, IoT/DTN prototypes & full-stack web app
 **Languages**
 
 <p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=0f172a" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C" />
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="./assets/badges/python.svg" alt="Python" />
+  <img src="./assets/badges/typescript.svg" alt="TypeScript" />
+  <img src="./assets/badges/javascript.svg" alt="JavaScript" />
+  <img src="./assets/badges/c.svg" alt="C" />
+  <img src="./assets/badges/cpp.svg" alt="C++" />
+  <img src="./assets/badges/java.svg" alt="Java" />
 </p>
 
 **Frontend & Backend**
 
 <p>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
-  <img src="https://img.shields.io/badge/TailwindCSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="TailwindCSS" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white" alt="CSS" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white" alt="SQLAlchemy" />
+  <img src="./assets/badges/react.svg" alt="React" />
+  <img src="./assets/badges/vite.svg" alt="Vite" />
+  <img src="./assets/badges/tailwindcss.svg" alt="Tailwind CSS" />
+  <img src="./assets/badges/html5.svg" alt="HTML5" />
+  <img src="./assets/badges/css.svg" alt="CSS" />
+  <img src="./assets/badges/fastapi.svg" alt="FastAPI" />
+  <img src="./assets/badges/sqlalchemy.svg" alt="SQLAlchemy" />
 </p>
 
 **Databases, IoT & ML**
 
 <p>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/MySQL-00758F?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
-  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=0f172a" alt="Supabase" />
-  <img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino" />
-  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-Learn" />
+  <img src="./assets/badges/postgresql.svg" alt="PostgreSQL" />
+  <img src="./assets/badges/mysql.svg" alt="MySQL" />
+  <img src="./assets/badges/sqlite.svg" alt="SQLite" />
+  <img src="./assets/badges/supabase.svg" alt="Supabase" />
+  <img src="./assets/badges/arduino.svg" alt="Arduino" />
+  <img src="./assets/badges/scikitlearn.svg" alt="Scikit-Learn" />
 </p>
 
 **Tools & Platforms**
 
 <p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
+  <img src="./assets/badges/git.svg" alt="Git" />
+  <img src="./assets/badges/github.svg" alt="GitHub" />
+  <img src="./assets/badges/github-actions.svg" alt="GitHub Actions" />
+  <img src="./assets/badges/docker.svg" alt="Docker" />
+  <img src="./assets/badges/vercel.svg" alt="Vercel" />
 </p>
 
 ---
